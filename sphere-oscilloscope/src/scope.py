@@ -232,7 +232,8 @@ def text_outlines(s, size, family=SERIF, italic=False, x=0.0, y=0.0):
     for ch in s:
         c.select_font_face(family, cairo.FONT_SLANT_ITALIC if italic else cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL)
         c.set_font_size(size)
-        c.new_path(); c.move_to(pen, y); c.text_path(ch)
+        # outline each glyph at the origin and shift it: cairo culls glyphs far outside its surface
+        c.new_path(); c.move_to(0, 0); c.text_path(ch)
         contours, cur = [], []
         for kind, pts in c.copy_path_flat():
             if kind == cairo.PATH_MOVE_TO:
@@ -243,6 +244,7 @@ def text_outlines(s, size, family=SERIF, italic=False, x=0.0, y=0.0):
                 if len(cur) > 2: cur.append(cur[0]); contours.append(np.array(cur))
                 cur = []
         if len(cur) > 2: contours.append(np.array(cur))
+        contours = [k + np.array([pen, y]) for k in contours]
         pen += c.text_extents(ch).x_advance
         if contours: glyphs.append({'ch': ch, 'contours': contours})
     return glyphs, pen - x
