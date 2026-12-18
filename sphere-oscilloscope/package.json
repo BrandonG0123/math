@@ -1,0 +1,19 @@
+{
+  "name": "sphere-oscilloscope",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "timeline": "tsx scripts/timeline.mts",
+    "tex": "tsx scripts/tex.mts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "mathjax-full": "3.2.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.0",
+    "typescript": "^5.9.0",
+    "vitest": "5.1.2"
+  }
+}

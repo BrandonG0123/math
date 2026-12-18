@@ -1,0 +1,13 @@
+The Extra Layer, on the scope (sphere-oscilloscope.mp4)
+
+Narration      the author's own recording (voice/voice.wav, edited in ../sphere-differentials)
+Picture        drawn in code (src/): cairo vector channels, an OpenCV/numpy phosphor pass, ffmpeg
+Music, foley   synthesized in code (sound/score.py, sound/foley.py); no samples or recordings
+Mix, master    sound/mix.py (ITU-R BS.1770-4 loudness, −14 LUFS, true peak ≤ −1.2 dBTP)
+
+Fonts
+  STIX Two Text      SIL Open Font License 1.1 (fonts/OFL-STIXTwo.txt), via @fontsource/stix-two-text
+  JetBrains Mono     SIL Open Font License 1.1 (fonts/OFL-JetBrainsMono.txt)
+Formulas         MathJax 3 (mathjax-full), Apache License 2.0, glyphs from the MathJax TeX fonts
+Libraries        pycairo (LGPL-2.1 / MPL-1.1), OpenCV (Apache-2.0), NumPy, SciPy (BSD), svgelements (MIT),
+                 soundfile (BSD), Pillow (MIT-CMU), fontTools (MIT)
