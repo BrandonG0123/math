@@ -1,0 +1,8 @@
+{
+	"about": "Lines of the original narration (first and last words) replaced by re-recorded takes. See tools/splice.py.",
+	"ops": [
+		{"id": "implicit", "orig": ["we're basically", "differentiating implicitly"], "take": ["we're basically", "differential"], "missing": "cut"},
+		{"id": "plug-in", "orig": ["we plug in", "for dr"], "take": ["we plug in", "for dr"], "missing": "keep"},
+		{"id": "tangent", "orig": ["and as we go", "the extra volume"], "take": ["and as we go", "the extra volume"], "missing": "keep"}
+	]
+}

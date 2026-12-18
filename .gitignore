@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+# the Blueprint version lives in its own session
+/sphere-blueprint/
+# rebuilt by sphere-differentials/build.sh
+/sphere-differentials/out/
+/sphere-differentials/sound/stems/
+/sphere-differentials/public/audio/mix.wav
+/sphere-differentials/*.mp4

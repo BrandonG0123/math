@@ -1,0 +1,46 @@
+[   0.62 –    2.96] How much extra filament did I use?
+[   4.42 –   11.34] First, the printing error. So how much of a difference could less than half a millimetre really make?
+[  12.48 –   17.20] Let's say I'm 3D printing a solid sphere with an 8 centimetre radius.
+[  18.26 –   24.32] My printer's calibration is a little bit off, so the radius comes out to 8.04 centimetres.
+[  25.32 –   29.14] And looking at these two spheres, I couldn't tell you which one was bigger.
+[  30.36 –   37.78] But precisely, how much extra filament did I use in this 0.04 centimetre difference?
+[  39.32 –   41.66] Well, first we need to look at the thin shell.
+[  42.38 –   47.96] So imagine I could take this sphere I meant to print outside of the one that I actually made.
+[  48.56 –   56.88] What would be left? Well, it would be this really, really thin shell that makes up the difference of, you know, the two spheres.
+[  57.48 –   63.54] So if we can come up with the volume of that shell, we'll know exactly how much extra filament I used.
+[  64.78 –   69.16] We know the volume of a sphere is 4 thirds pi r cubed.
+[  69.46 –   73.76] What we want to know is how fast the volume changes as the radius increases.
+[  74.62 –   78.20] So we take the derivative with respect to r here.
+[  78.92 –   85.30] And then 3 comes down, it cancels out with the 3 on the bottom, and then we're left with the equation 4 pi r squared.
+[  86.48 –   92.30] Now, you're probably thinking that equation looks familiar, and you've probably learned it before calculus.
+[  92.68 –   97.46] Well, it happens to be the same equation for finding the surface area of a sphere.
+[  98.20 –  103.76] Well, think about playing basketball, you know, using a painted basketball.
+[ 104.30 –  114.20] If the paint coat on the basketball is really, really thin, we can estimate how much paint we used by multiplying the surface area of the basketball by the thickness of the paint.
+[ 114.78 –  117.64] And that's exactly what we're going to do with our shell here.
+[ 118.52 –  122.46] We'll call the thickness of the shell dr.
+[ 123.32 –  130.42] That's how much the radius changed, and we'll call the estimate for this extra volume dv.
+[ 131.10 –  140.82] So, dv is going to equal 4 pi r squared times dr. We're basically just differentiating implicitly.
+[ 141.38 –  144.88] We plug in 8 for r, and 0.4 for dr.
+[ 144.88 –  152.80] We get 10.24 pi, which is about 32.17 cubic centimeters of extra filament.
+[ 153.94 –  159.50] So, where does that number show up on a graph, for an example?
+[ 160.22 –  166.14] Well, we can graph the volume of the sphere against its radius and draw a tangent line at a radius of 8.
+[ 167.00 –  171.36] We're going to zoom in here because the line and the curve, they look really, really similar.
+[ 171.36 –  179.54] And as we go from 8 to 8.4, the tangent line, it goes up 32.17, so that's going to be our estimate for the extra volume.
+[ 180.22 –  184.68] If we add that to the volume we started with, we get an estimate for the whole sphere.
+[ 185.18 –  187.82] That's what the linearization formula does for us.
+[ 188.38 –  194.24] We take the original volume and add the slope of the tangent line times the change in the radius.
+[ 195.02 –  197.20] Now, I've got to see how close we actually got.
+[ 197.90 –  204.38] So, let's plug both radii into the original volume formula and subtract the smaller volume from the larger one.
+[ 205.02 –  211.22] We get around 32.3 cubic centimeters. That's the actual change in volume, or delta v.
+[ 211.68 –  217.28] The absolute difference between delta v and dv is only about 0.16 cubic centimeters.
+[ 218.52 –  221.40] So, why was it a little low?
+[ 221.40 –  223.40] Well, think back to the basketball.
+[ 224.04 –  230.94] Once the basketball is painted, Nexco has a slightly bigger surface to cover because it's paint on top of paint.
+[ 231.30 –  236.90] We used the original surface area the entire time, so we underestimated just a little bit.
+[ 237.38 –  238.34] And you can see it right here.
+[ 238.46 –  242.38] The second derivative is 8 pi r, which is positive for any positive radius.
+[ 242.88 –  246.76] So, the graph is concave up and the tangent line falls just below the curve.
+[ 247.48 –  248.90] That tiny gap is our error.
+[ 248.90 –  255.48] So, even though I could barely tell the two spheres apart, that extra 4 tenths of a millimeter,
+[ 255.72 –  258.56] it cost me over 32 cubic centimeters of filament.
+[ 259.34 –  263.26] So, that's definitely a fair amount, and now we know.

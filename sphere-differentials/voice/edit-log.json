@@ -1,0 +1,79 @@
+[
+ {
+  "id": "implicit",
+  "orig": [
+   138.49,
+   140.95
+  ],
+  "cut": [
+   138.37,
+   141.07
+  ],
+  "pauses": [
+   0.27,
+   0.45
+  ],
+  "action": "cut",
+  "new": 138.37
+ },
+ {
+  "id": "plug-in",
+  "orig": [
+   141.4,
+   144.985
+  ],
+  "cut": [
+   141.28,
+   145.105
+  ],
+  "pauses": [
+   0.45,
+   0.56
+  ],
+  "room_tone_db": -63.8,
+  "action": "replace",
+  "take": "take3.m4a",
+  "takes_found": 1,
+  "take_span": [
+   0.825,
+   4.94
+  ],
+  "gain_db": -4.1,
+  "eq_max_db": 6.0,
+  "text": "We plug in 8 for r and 0 .04 for dr.",
+  "new": [
+   138.58,
+   142.935
+  ]
+ },
+ {
+  "id": "tangent",
+  "orig": [
+   171.805,
+   179.64
+  ],
+  "cut": [
+   171.685,
+   179.685
+  ],
+  "pauses": [
+   0.385,
+   0.76
+  ],
+  "room_tone_db": -66.5,
+  "action": "replace",
+  "take": "take4.m4a",
+  "takes_found": 1,
+  "take_span": [
+   0.8,
+   11.565
+  ],
+  "gain_db": -2.2,
+  "eq_max_db": 6.0,
+  "text": "And as we go from 8 to 8 .04, the tangent line, it goes up 32 .17, so that's going to be our estimate for the extra volume",
+  "new": [
+   169.515,
+   180.445
+  ]
+ }
+]

@@ -1,0 +1,31 @@
+HOW MUCH EXTRA FILAMENT? — linearization and differentials, one 3D-printed sphere
+
+Narration
+  Written and recorded by the author (voice/narration.m4a; two lines re-recorded and spliced in,
+  voice/takes/). Their own material.
+
+Music
+  Original score written for this film (sound/score.py), played on sampled instruments:
+  vibraphone, bowed vibraphone, marimba, glockenspiel, hand chimes, harp, double bass and cello
+  pizzicato.
+  Samples (CC0 1.0):
+    VS Chamber Orchestra: Community Edition, Versilian Studios — https://github.com/sgossner/VSCO-2-CE
+    Versilian Community Sample Library, Versilian Studios — https://github.com/sgossner/VCSL
+
+Sound effects and ambience
+  Synthesised for this film from noise and sine waves (sound/foley.py), with the Lemo-Opuscar
+  sfx toolkit. No recorded samples.
+
+Fonts (SIL Open Font License 1.1; licence texts in public/fonts/)
+  Archivo — Omnibus-Type
+  JetBrains Mono — JetBrains
+
+Equations
+  Typeset with MathJax 3 (Apache License 2.0); its TeX font glyphs are embedded as SVG paths.
+
+Software
+  Remotion 4 — video rendering. Remotion License: free for individuals, non-profits and companies
+  of up to 3 people; larger for-profit companies need a company licence (https://remotion.dev/license).
+  three.js — 3D line-art engine (MIT License).
+  d3-scale — graph scales (ISC License).
+  faster-whisper with Whisper small.en (MIT License) — used to align the narration; not in the film.

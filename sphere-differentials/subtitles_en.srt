@@ -1,0 +1,267 @@
+1
+00:00:00,620 --> 00:00:03,560
+How much extra filament did I use?
+
+2
+00:00:04,180 --> 00:00:06,900
+First, the printing error.
+
+3
+00:00:07,080 --> 00:00:11,817
+So how much of a difference could less than half a millimeter really make?
+
+4
+00:00:12,480 --> 00:00:17,702
+Let's say I'm 3D printing a solid sphere with an 8 centimeter radius.
+
+5
+00:00:18,291 --> 00:00:20,946
+My printer's calibration is a little bit off,
+
+6
+00:00:20,946 --> 00:00:24,920
+so the radius comes out to 8.04 centimeters.
+
+7
+00:00:25,278 --> 00:00:29,740
+And looking at these two spheres, I couldn't tell you which one was bigger.
+
+8
+00:00:30,420 --> 00:00:38,380
+But precisely, how much extra filament did I use in this 0.04 centimeter difference?
+
+9
+00:00:39,413 --> 00:00:42,260
+Well, first we need to look at the thin shell.
+
+10
+00:00:42,401 --> 00:00:45,360
+So imagine I could take this sphere I meant to
+
+11
+00:00:45,360 --> 00:00:48,560
+print outside of the one that I actually made.
+
+12
+00:00:48,951 --> 00:00:49,980
+What would be left?
+
+13
+00:00:49,980 --> 00:00:51,880
+Well, it would be this really, really thin shell
+
+14
+00:00:51,880 --> 00:00:55,740
+that makes up the difference of, you know,
+
+15
+00:00:56,092 --> 00:00:57,572
+the two spheres.
+
+16
+00:00:57,572 --> 00:01:00,940
+So if we can come up with the volume of that shell,
+
+17
+00:01:01,130 --> 00:01:04,117
+we'll know exactly how much extra filament I used.
+
+18
+00:01:04,951 --> 00:01:09,457
+We know the volume of a sphere is 4/3 πr³.
+
+19
+00:01:09,460 --> 00:01:14,360
+What we want to know is how fast the volume changes as the radius increases.
+
+20
+00:01:15,041 --> 00:01:18,650
+So we take the derivative with respect to r here.
+
+21
+00:01:18,920 --> 00:01:22,763
+And then 3 comes down, it cancels out with the 3 on the bottom,
+
+22
+00:01:22,763 --> 00:01:25,900
+and then we're left with the equation 4πr².
+
+23
+00:01:26,540 --> 00:01:29,980
+Now, you're probably thinking, that equation looks familiar,
+
+24
+00:01:30,018 --> 00:01:32,660
+and you've probably learned it before calculus.
+
+25
+00:01:32,660 --> 00:01:38,060
+Well, it happens to be the same equation for finding the surface area of a sphere.
+
+26
+00:01:38,587 --> 00:01:44,345
+Well, think about playing basketball, you know, using a painted basketball.
+
+27
+00:01:44,345 --> 00:01:48,040
+If the paint coat on the basketball is really, really thin,
+
+28
+00:01:48,040 --> 00:01:51,140
+we can estimate how much paint we used by multiplying the
+
+29
+00:01:51,140 --> 00:01:54,800
+surface area of the basketball by the thickness of the paint.
+
+30
+00:01:55,003 --> 00:01:58,232
+And that's exactly what we're going to do with our shell here.
+
+31
+00:01:58,729 --> 00:02:03,060
+We'll call the thickness of the shell dr.
+
+32
+00:02:03,507 --> 00:02:05,729
+That's how much the radius changed,
+
+33
+00:02:05,729 --> 00:02:11,040
+and we'll call the estimate for this extra volume dV.
+
+34
+00:02:11,560 --> 00:02:18,600
+So dV is going to equal 4πr² times dr.
+
+35
+00:02:18,600 --> 00:02:23,220
+We plug in 8 for r and 0.04 for dr.
+
+36
+00:02:23,220 --> 00:02:31,240
+We get 10.24π, which is about 32.17 cubic centimeters of extra filament.
+
+37
+00:02:31,677 --> 00:02:37,960
+So where does that number show up on a graph, for an example?
+
+38
+00:02:38,020 --> 00:02:40,680
+Well, we can graph the volume of the sphere against
+
+39
+00:02:40,680 --> 00:02:44,580
+its radius and draw a tangent line at a radius of 8.
+
+40
+00:02:45,086 --> 00:02:47,860
+We're going to zoom in here because the line and the curve,
+
+41
+00:02:47,860 --> 00:02:49,640
+they look really, really similar.
+
+42
+00:02:49,640 --> 00:02:56,980
+And as we go from 8 to 8.04, the tangent line, it goes up 32.17,
+
+43
+00:02:57,192 --> 00:03:00,180
+so that's going to be our estimate for the extra volume.
+
+44
+00:03:00,180 --> 00:03:02,540
+If we add that
+
+45
+00:03:02,918 --> 00:03:06,060
+to the volume we started with, we get an estimate for the whole sphere.
+
+46
+00:03:06,080 --> 00:03:09,124
+That's what the linearization formula does for us.
+
+47
+00:03:09,302 --> 00:03:12,480
+We take the original volume and add the slope of
+
+48
+00:03:12,480 --> 00:03:15,600
+the tangent line times the change in the radius.
+
+49
+00:03:16,188 --> 00:03:18,540
+Now I've got to see how close we actually got.
+
+50
+00:03:18,680 --> 00:03:22,835
+So let's plug both radii into the original volume formula
+
+51
+00:03:22,835 --> 00:03:25,740
+and subtract the smaller volume from the larger one.
+
+52
+00:03:25,922 --> 00:03:28,740
+We get around 32.3 cubic centimeters.
+
+53
+00:03:28,740 --> 00:03:32,600
+That's the actual change in volume, or ΔV.
+
+54
+00:03:32,629 --> 00:03:38,680
+The absolute difference between ΔV and dV is only about 0.16 cubic centimeters.
+
+55
+00:03:39,960 --> 00:03:42,760
+So why was it a little low?
+
+56
+00:03:42,780 --> 00:03:44,700
+Well, think back to the basketball.
+
+57
+00:03:44,841 --> 00:03:48,180
+Once the basketball's painted, the next coat has a slightly
+
+58
+00:03:48,180 --> 00:03:52,156
+bigger surface to cover because it's paint on top of paint.
+
+59
+00:03:52,156 --> 00:03:55,343
+We used the original surface area the entire time,
+
+60
+00:03:55,343 --> 00:03:58,060
+so we underestimated just a little bit.
+
+61
+00:03:58,060 --> 00:03:59,220
+And you can see it right here.
+
+62
+00:03:59,220 --> 00:04:03,658
+The second derivative is 8πr, which is positive for any positive radius.
+
+63
+00:04:03,658 --> 00:04:08,139
+So the graph is concave up, and the tangent line falls just below the curve.
+
+64
+00:04:08,371 --> 00:04:10,200
+That tiny gap is our error.
+
+65
+00:04:10,200 --> 00:04:15,120
+So even though I could barely tell the two spheres apart, that extra 4
+
+66
+00:04:15,120 --> 00:04:19,880
+tenths of a millimeter, it cost me over 32 cubic centimeters of filament.
+
+67
+00:04:20,196 --> 00:04:24,620
+So that's definitely a fair amount, and now we know.

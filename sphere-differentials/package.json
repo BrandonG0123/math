@@ -1,0 +1,34 @@
+{
+  "name": "sphere-differentials",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "tex": "tsx scripts/tex.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/archivo": "5.3.1",
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "@remotion/cli": "4.0.550",
+    "@remotion/fonts": "4.0.550",
+    "@remotion/media": "4.0.550",
+    "@remotion/paths": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "d3-scale": "4.0.3",
+    "mathjax-full": "3.2.2",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
+    "remotion": "4.0.550",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/d3-scale": "^4.0.8",
+    "@types/react": "^19.1.0",
+    "@types/three": "^0.187.0",
+    "tsx": "^4.23.0",
+    "typescript": "^5.9.0",
+    "vitest": "5.1.2"
+  }
+}

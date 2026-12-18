@@ -1,0 +1,10 @@
+{
+ "lufs": -14.0,
+ "true_peak_dbtp": -1.2,
+ "limiter_max_gr_db": -0.94,
+ "limiter_time_over_1db_s": 0.0,
+ "voice_over_bed_db": 10.0,
+ "low_20_120_vs_120_8k_db": -8.0,
+ "voice_noise_floor_in_pauses_dbfs": -48.0,
+ "iterations": 1
+}
